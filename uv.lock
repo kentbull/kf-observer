@@ -353,7 +353,7 @@ wheels = [
 [[package]]
 name = "keri"
 version = "2.1.0.dev1"
-source = { git = "https://github.com/kentbull/keripy.git?rev=b602a59665e0e8cea86d54dbfce22adc044b26a4#b602a59665e0e8cea86d54dbfce22adc044b26a4" }
+source = { git = "https://github.com/kentbull/keripy.git?rev=ea079c6f99df44a6762be0095206724147f43d28#ea079c6f99df44a6762be0095206724147f43d28" }
 dependencies = [
     { name = "apispec" },
     { name = "blake3" },
@@ -401,7 +401,7 @@ dev = [
 requires-dist = [
     { name = "falcon", specifier = ">=4.2.0" },
     { name = "hio", git = "https://github.com/kentbull/hio.git?rev=22412a3ea9f8ab40a412f72bcfa94b3efe4be199" },
-    { name = "keri", git = "https://github.com/kentbull/keripy.git?rev=b602a59665e0e8cea86d54dbfce22adc044b26a4" },
+    { name = "keri", git = "https://github.com/kentbull/keripy.git?rev=ea079c6f99df44a6762be0095206724147f43d28" },
     { name = "multicommand", specifier = ">=1.0.0" },
     { name = "pytest", marker = "extra == 'dev'", specifier = ">=9.0.2" },
     { name = "ruff", marker = "extra == 'dev'", specifier = ">=0.11.0,<0.16" },

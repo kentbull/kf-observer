@@ -26,7 +26,7 @@ classifiers = [
 
 dependencies = [
     "hio @ git+https://github.com/kentbull/hio.git@22412a3ea9f8ab40a412f72bcfa94b3efe4be199",
-    "keri @ git+https://github.com/kentbull/keripy.git@b602a59665e0e8cea86d54dbfce22adc044b26a4",
+    "keri @ git+https://github.com/kentbull/keripy.git@ea079c6f99df44a6762be0095206724147f43d28",
     "multicommand>=1.0.0",
     "falcon>=4.2.0",
 ]
