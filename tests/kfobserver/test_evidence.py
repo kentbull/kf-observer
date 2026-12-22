@@ -61,7 +61,7 @@ def tlsServer(raw, certificate=SERVER_TLS, requests=None):
     app = falcon.App()
     app.add_route('/', Bulk())
     servant = tcp.ServerTls(host='127.0.0.1', port=0,
-        keypath=str(certificate), certpath=str(certificate), certify=ssl.CERT_NONE)
+        keypath=str(certificate), certpath=str(certificate), certify=ssl.CERT_NONE, tymeout=30.0)
     server = http.Server(servant=servant, app=app)
     assert server.reopen()
     server.servant.eha = server.servant.ha
